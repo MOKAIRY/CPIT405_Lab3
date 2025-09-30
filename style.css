@@ -1,0 +1,33 @@
+.image {
+  size: 20%;
+  border-style: solid;
+  border-width: 30px;
+  border-top-color: skyblue;
+  border-bottom-color: lightgreen;
+  border-left-color: #ffefd5;
+  border-right-color: lightpink;
+}
+
+p > span {
+  color: red;
+}
+#header span {
+  color: pink;
+}
+span {
+  color: green;
+}
+#header *:last-child {
+  color: orange;
+}
+#header span:first-child:hover {
+  color: blue;
+}
+
+table,
+th,
+td {
+  border: 1px solid;
+  padding: 5px;
+  text-align: center;
+}
